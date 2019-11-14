@@ -1,0 +1,3 @@
+Hiện nay vẫn còn rất nhiều các doanh nghiệp Việt Nam vướng phải những vấn đề khó chịu trong kinh doanh khi giao thương với những doanh nghiệp nước ngoài khi đặt hết niềm tin mà không hề có bất cứ sự tìm hiểu chi tiết nào. Đối với doanh nhân Đỗ Trùng Dương, đây là một việc hết sức rủi ro vì sẽ dễ gặp phải những hành vi lừa đảo.  
+
+Xem thêm thông tin tại: **https://dotrungduongtienphongchongluadaobds.blogspot.com/**
